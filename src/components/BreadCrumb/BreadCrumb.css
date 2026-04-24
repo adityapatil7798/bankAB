@@ -1,0 +1,48 @@
+.breadcrumb-container {
+    display: flex;
+    align-items: center;
+    font-size: 1rem;
+  
+    padding: 10px 20px;
+
+    border-radius: 8px;
+
+  }
+  
+  .breadcrumb-link {
+    display: flex;
+    align-items: center;
+    color: #007bff; /* Blue for links */
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  .breadcrumb-link:hover {
+    color: #0056b3; /* Darker blue on hover */
+    text-decoration: underline;
+  }
+  
+  .breadcrumb-icon {
+    margin-right: 6px;
+    font-size: 1rem;
+    color: #007bff;
+  }
+  
+  .breadcrumb-divider {
+    margin: 0 10px;
+    color: #6c757d; /* Gray for divider */
+    font-size: 1.2rem;
+  }
+  
+  .breadcrumb-current {
+    font-weight: 600;
+    color: #333;
+  }
+  
+  @media screen and (max-width: 768px) {
+    .breadcrumb-container {
+      padding: 8px 16px;
+      font-size: 0.9rem;
+    }
+  }
+  
